@@ -64,23 +64,93 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Typology is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Typology is a Paris-based skincare and personal-care brand that designs and manufactures natural, vegan products in France, sold direct-to-consumer through its own websites (France, UK, US, Germany, Italy, Netherlands, Japan and global storefronts) along with an online skin diagnostic. The company is B Corp certified and has a secondary-market listing on Nasdaq Private Market. It publishes no public developer API or documentation; its storefronts load a private GraphQL backend (appsync-fr.typology.com) that we observed but did not call.
 
-**Areas:** Company
+**Areas:** Company · Skincare · Cosmetics · Consumer Goods · E-Commerce · Direct To Consumer · Beauty · France
 
 ## Typology on APIs.io
 
 Everything profiled for Typology is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/typology/](https://apis.io/providers/typology/)** — or go straight to one of the APIs or properties below.
 
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Typology Domain Security](https://apis.io/security/typology/typology-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Typology Plans Pricing](https://apis.io/plans/typology/typology-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Typology Rate Limits](https://apis.io/rate-limits/typology/typology-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.nasdaqprivatemarket.com/)
+- [Website](https://www.typology.com/)
+- [Support](https://www.typology.com/support)
+- [Blog](https://www.typology.com/carnet)
+- [Terms of service](https://www.typology.com/conditions-generales-de-vente)
+- [Privacy policy](https://www.typology.com/politique-de-confidentialite)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/typology/](https://apis.io/providers/typology/).
+**Kin Score 11.4** — emerging · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.4 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 7.1 |
+| Access clarity | 27.7 |
+
+**Agent readiness 5.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/typology/](https://apis.io/providers/typology/).
 
 ## How this profile is made
 
